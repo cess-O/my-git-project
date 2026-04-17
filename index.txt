@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Master branch change
+=======
+Change from feature-login branch
+>>>>>>> feature-login
